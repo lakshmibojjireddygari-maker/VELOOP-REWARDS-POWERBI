@@ -1,47 +1,74 @@
-VELoop Rewards – Power BI Dashboard
+# VELOOP Rewards – Power BI Analytics Dashboard
 
-Project Overview
+## Project Overview
 
-VELoop Rewards is a data analytics project focused on analyzing user activity, registrations, sessions, feature usage, and engagement. This project uses Microsoft Power BI to transform raw data into meaningful insights through interactive dashboards and visualizations.
+The VELOOP Rewards Analytics Dashboard is an interactive Power BI project developed as part of the Data Analyst Internship.
 
-Dashboard Features
+The project focuses on analyzing user activity, engagement, rewards, wallet transactions, withdrawals, and referrals through interactive dashboards.
 
-- User Analytics
-- Registration Analysis
-- User Activity Analysis
-- Session Analysis
-- Feature Usage Analysis
-- Referral Analytics
-- KPI Cards and Interactive Charts
-- Filters and Slicers for data exploration
+## Dashboard Pages
 
-Technologies Used
+The project contains seven interactive dashboards:
+
+1. **Executive Overview** – Provides an overall summary of key metrics and performance indicators.
+2. **User Analytics** – Analyzes user registrations, active users, inactive users, acquisition sources, and user distribution.
+3. **Engagement Analytics** – Tracks user activity, feature usage, task activity, and engagement patterns.
+4. **Rewards Analytics** – Analyzes reward activity, reward status, and reward distribution.
+5. **Wallet Analytics** – Provides insights into wallet transactions and related activities.
+6. **Withdrawals Analytics** – Analyzes withdrawal requests, statuses, amounts, and trends.
+7. **Referrals Analytics** – Tracks referral activity, referral sources, and referral trends.
+
+## Data Sources
+
+The dashboards use the datasets provided for the internship project, with additional simulated data where required.
+
+**Simulated data used:**
+- **Withdrawals Analytics:** Uses the `Simulated_Withdrawals_1000_Matched_UserIDs` dataset.
+- **Referrals Analytics:** Uses the `Simulated_Referrals_1000_Matched_UserIDs` dataset.
+
+The simulated datasets were used to support dashboard requirements where additional withdrawal and referral records were needed.
+
+The remaining dashboard data uses the other internship-provided datasets.
+
+## Tools and Technologies
 
 - Microsoft Power BI Desktop
 - Power Query
 - DAX (Data Analysis Expressions)
+- Microsoft Excel
 
-Project File
+## Key Features
 
-- "VELOOP-Dashboard1.pbix" – Power BI dashboard file.
+- Seven interactive dashboard pages.
+- KPI cards and data visualizations.
+- Interactive slicers and filters.
+- Cross-filtering between visuals.
+- Page navigation using a vertical sidebar.
+- Expandable and collapsible navigation menu.
+- Data cleaning and transformation using Power Query.
+- Calculated measures using DAX.
 
-How to Run the Project
+## Dashboard Design
 
-1. Download the ".pbix" file from this repository.
-2. Install Microsoft Power BI Desktop.
-3. Open the downloaded ".pbix" file in Power BI Desktop.
-4. Explore the dashboard pages, KPI cards, charts, filters, and slicers.
+The dashboards use a modern dark-themed visual design with different colour combinations across individual pages.
 
-Project Purpose
+Each page has its own visual styling, with clear titles, KPI cards, charts, and organized layouts to improve readability and usability.
 
-The main objective is to analyze user engagement and product usage patterns and present actionable insights through interactive data visualizations.
+## How to Use
 
-Project Status
+1. Download the `.pbix` file from this repository.
+2. Open it using Microsoft Power BI Desktop.
+3. Wait for the report to load.
+4. Navigate through the seven dashboard pages using the sidebar.
+5. Use slicers and filters to explore the data.
+6. Select charts and visuals to interact with the report.
 
-Power BI dashboard development completed. Additional project components may be integrated in future development stages.
+## Project Objective
 
-Developer
+The main objective is to develop an interactive analytics solution that helps understand user behaviour, engagement, rewards, wallet activity, withdrawals, and referrals.
 
-B. Lakshmi Devi
-B.Tech – Final Year, CSE-C
-RECW
+This project also demonstrates practical skills in data preparation, data modeling, DAX calculations, dashboard development, and data visualization using Power BI.
+
+## Project Status
+
+The seven dashboard pages have been developed with interactive visuals, KPIs, filters, and navigation features.
